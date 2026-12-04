@@ -44,43 +44,54 @@
 
 
 
-<div align="center">
-<div align="center">
-  &nbsp; <h2 style="display:inline"> Tech Stack</h2> &nbsp;
-  <img src="https://github.com/Rawanessam1313/Rawanessam1313/blob/main/images/retrocomputer.gif" width="70" alt="retro computer" />
-</div>
-  
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![ASP.NET Web API](https://img.shields.io/badge/ASP.NET-Web%20API-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-![RESTful API](https://img.shields.io/badge/RESTful-API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
 
 
+## `> TECH_STACK.EXE`
+
+```bash
+C:\RAWAN\SKILLS> backend --list
+
+[01] C# | .NET | ASP.NET Core
+[02] Entity Framework Core | LINQ
+[03] RESTful APIs | ASP.NET Core Identity
+```
+
+```bash
+C:\RAWAN\SKILLS> frontend --list
+
+[01] Angular | TypeScript | JavaScript
+[02] HTML5 | CSS3 | Bootstrap
+```
+
+```bash
+C:\RAWAN\SKILLS> database --list
+
+[01] Microsoft SQL Server
+```
+
+```bash
+C:\RAWAN\SKILLS> tools --list
+
+[01] Git | GitHub | Postman
+[02] Swagger | Figma
+```
+
+```bash
+C:\RAWAN\SKILLS> architecture --list
+
+[01] Clean Architecture | CQRS | MediatR
+[02] Repository Pattern | Unit of Work
+[03] SOLID | JWT | RBAC
+[04] SignalR | xUnit
+```
+
+```bash
+C:\RAWAN\SKILLS> echo "Always learning..."
+```
 
 
-<div align="center">
-
-&nbsp; <h2 style="display:inline">GitHub Analytics</h2> &nbsp;
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Rawanessam1313&theme=tokyonight&hide_border=true"/>
-
-<br/>
 
 
-</div>
 
 <div align="center">
 
