@@ -1,23 +1,27 @@
 
 
 
+
+<div align="center">
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=778873&center=true&vCenter=true&width=600&lines=Full-Stack+.NET+Developer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Rawan+Essam;Software+Engineer" alt="Rawan Essam - Software Engineer" />
 </a>
 
-
+<br/>
 
 <a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
-  <img src="https://img.shields.io/badge/LinkedIn-778873?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=00000000" />
 </a>
-
 <a href="mailto:rawanessamwork@gmail.com">
-  <img src="https://img.shields.io/badge/Email-778873?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=00000000" />
+</a>
+<a href="https://github.com/Rawanessam1313">
+  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=00000000" />
 </a>
 
-<a href="https://github.com/Rawanessam1313">
-  <img src="https://img.shields.io/badge/GitHub-778873?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+</div>
+
 
 
 
