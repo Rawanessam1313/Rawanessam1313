@@ -44,52 +44,37 @@
 
 
 
+<div align="center">
 
+<h2>
+  Tech Stack
+  <img src="https://github.com/Rawanessam1313/Rawanessam1313/blob/main/images/retrocomputer.gif"
+       width="55" align="center" alt="retro computer"/>
+</h2>
 
-## `> TECH_STACK.EXE`
+<p>
+  <img src="https://img.shields.io/badge/C%23-121011?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-121011?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ASP.NET_Core-121011?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Angular-121011?style=for-the-badge&logo=angular&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-121011?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-121011?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-121011?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-121011?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-```bash
-C:\RAWAN\SKILLS> backend --list
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-121011?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-121011?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-121011?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swagger-121011?style=for-the-badge&logo=swagger&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-121011?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-121011?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-121011?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
 
-[01] C# | .NET | ASP.NET Core
-[02] Entity Framework Core | LINQ
-[03] RESTful APIs | ASP.NET Core Identity
-```
-
-```bash
-C:\RAWAN\SKILLS> frontend --list
-
-[01] Angular | TypeScript | JavaScript
-[02] HTML5 | CSS3 | Bootstrap
-```
-
-```bash
-C:\RAWAN\SKILLS> database --list
-
-[01] Microsoft SQL Server
-```
-
-```bash
-C:\RAWAN\SKILLS> tools --list
-
-[01] Git | GitHub | Postman
-[02] Swagger | Figma
-```
-
-```bash
-C:\RAWAN\SKILLS> architecture --list
-
-[01] Clean Architecture | CQRS | MediatR
-[02] Repository Pattern | Unit of Work
-[03] SOLID | JWT | RBAC
-[04] SignalR | xUnit
-```
-
-```bash
-C:\RAWAN\SKILLS> echo "Always learning..."
-```
-
-
+</div>
 
 
 
