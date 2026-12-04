@@ -17,10 +17,11 @@
   <img src="https://img.shields.io/badge/LinkedIn-transparent?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=transparent&color=transparent" />
 </a>
 <a href="mailto:rawanessamwork@gmail.com">
-  <img src="https://img.shields.io/badge/Email-transparent?style=for-the-badge&logo=gmail&logoColor=white&labelColor=transparent&color=transparent" />
+  <img src="https://img.shields.io/badge/Email-%23121011.svg?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/Rawanessam1313">
-  <img src="https://img.shields.io/badge/GitHub-transparent?style=for-the-badge&logo=github&logoColor=white&labelColor=transparent&color=transparent" />
+  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
+  
 </a>
 
 </div>
