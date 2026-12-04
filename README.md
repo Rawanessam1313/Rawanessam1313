@@ -1,5 +1,4 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=778873&height=180&section=header&text=Hi%20There,%20I'm%20Rawan&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20.NET%20Developer&descAlignY=58&descSize=18"/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rawanessam1313&label=Profile%20Views&color=778873&style=for-the-badge"/>
@@ -103,4 +102,4 @@
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=778873&height=100&section=footer">
+
