@@ -8,7 +8,7 @@
 <br/>
 
 <p align="center">
-  <img src="aurora-cabin-snowfall.gif" alt="Aurora Cabin Snowfall, animated ASCII art" width="720">
+  <img src="images/aurora-cabin-snowfall-1920x1080.gif" alt="Aurora Cabin Snowfall, animated ASCII art" width="720">
 </p>
 
 <br/>
