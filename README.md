@@ -1,18 +1,11 @@
 
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rawanessam1313&label=Profile%20Views&color=778873&style=for-the-badge"/>
-</p>
-
-<div align="center">
-
-<img src="https://github.com/Rawanessam1313/Rawanessam1313/blob/main/images/download%20(3).gif" width="70"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=778873&center=true&vCenter=true&width=600&lines=Full-Stack+.NET+Developer;Angular+%2B+.NET+%2B+Clean+Architecture;Building+Modern+Web+Applications" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+
 
 <a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
   <img src="https://img.shields.io/badge/LinkedIn-778873?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -26,7 +19,6 @@
   <img src="https://img.shields.io/badge/GitHub-778873?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
 
 
 
