@@ -83,6 +83,16 @@
 
 </div>
 
+<div align="center">
+
+<h2>My Git Koi 🐟</h2>
+
+<img src="koi/koi.gif" width="256" alt="My GitHub Koi"/>
+
+<p><i>Growing with every contribution.</i></p>
+
+</div>
+
 
 
 <div align="center">
