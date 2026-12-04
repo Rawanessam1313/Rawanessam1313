@@ -84,22 +84,6 @@
 
 <div align="center">
 
-<h2>My Git Koi 🐟</h2>
-
 <img src="koi/koi.gif" width="256" alt="My GitHub Koi"/>
 
-<p><i>Growing with every contribution.</i></p>
-
 </div>
-
-
-
-<div align="center">
-
-###  One more try...
-
-<img src="https://github.com/Rawanessam1313/Rawanessam1313/blob/main/images/cat-ezgif.com-video-to-gif-converter.gif" width="400"/>
-
-</div>
-
-
