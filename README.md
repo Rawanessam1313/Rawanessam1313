@@ -1,12 +1,12 @@
 
 <!-- Name & Title - Right Aligned -->
-<div align="right">
+
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=300&size=28&pause=1000&color=FFFFFF&center=false&vCenter=true&width=600&lines=Rawan+Essam;Full+Stack+Software+Engineer" alt="Rawan Essam | Full Stack Software Engineer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=300&size=28&pause=1000&color=FFFFFF&center=false&width=600&lines=Rawan+Essam;Full+Stack+Software+Engineer" alt="Rawan Essam | Full Stack Software Engineer" />
 </a>
 
-</div>
+
 
 <br/>
 
