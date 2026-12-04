@@ -1,29 +1,29 @@
 
-
-
-
-<div align="center">
+<!-- Name & Title - Right Aligned -->
+<div align="right">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Rawan+Essam;Software+Engineer" alt="Rawan Essam - Software Engineer" />
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
-  <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=00000000" />
-</a>
-<a href="mailto:rawanessamwork@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=00000000" />
-</a>
-<a href="https://github.com/Rawanessam1313">
-  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=00000000" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&weight=300&size=28&pause=1000&color=FFFFFF&center=false&vCenter=true&width=600&lines=Rawan+Essam;Full+Stack+Software+Engineer" alt="Rawan Essam | Full Stack Software Engineer" />
 </a>
 
 </div>
 
+<br/>
 
+<!-- Social Links - Centered -->
+<div align="center">
 
+<a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
+  <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=transparent" />
+</a>
+<a href="mailto:rawanessamwork@gmail.com">
+  <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=transparent" />
+</a>
+<a href="https://github.com/Rawanessam1313">
+  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=transparent" />
+</a>
+
+</div>
 
 
 
