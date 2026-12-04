@@ -14,13 +14,13 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
-  <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=00000000&color=00000000" />
+  <img src="https://img.shields.io/badge/LinkedIn-transparent?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=transparent&color=transparent" />
 </a>
 <a href="mailto:rawanessamwork@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=00000000&color=00000000" />
+  <img src="https://img.shields.io/badge/Email-transparent?style=for-the-badge&logo=gmail&logoColor=white&labelColor=transparent&color=transparent" />
 </a>
 <a href="https://github.com/Rawanessam1313">
-  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=00000000&color=00000000" />
+  <img src="https://img.shields.io/badge/GitHub-transparent?style=for-the-badge&logo=github&logoColor=white&labelColor=transparent&color=transparent" />
 </a>
 
 </div>
