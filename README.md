@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=transparent" />
 </a>
 <a href="https://github.com/Rawanessam1313">
-  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=transparent" />
+  <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github" />
 </a>
 
 </div>
