@@ -14,7 +14,7 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/rawan-essam-22794b1bb">
-  <img src="https://img.shields.io/badge/LinkedIn-transparent?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=transparent&color=transparent" />
+  <img src="https://img.shields.io/badge/LinkedIn-%23121011.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:rawanessamwork@gmail.com">
   <img src="https://img.shields.io/badge/Email-%23121011.svg?style=for-the-badge&logo=gmail&logoColor=white" />
